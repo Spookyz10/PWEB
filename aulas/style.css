@@ -1,4 +1,133 @@
-.center {
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 60px 20px;
+  background: linear-gradient(135deg, #4b6cb7, #3a3f6e);
+  font-family: "Trebuchet MS", sans-serif;
+  color: #f2f3f7;
+  text-align: center;
   display: flex;
+  flex-direction: column;
+  align-items: center;
   justify-content: center;
+}
+
+h1 {
+  font-family: Georgia, serif;
+  font-size: 36px;
+  margin-bottom: 4px;
+}
+
+.autoria {
+  font-size: 14px;
+  color: #d7dbf0;
+  margin-bottom: 28px;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+nav button {
+  font-family: "Trebuchet MS", sans-serif;
+  background: #ffffff;
+  color: #3a3f6e;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 30px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+main {
+  width: 100%;
+  max-width: 560px;
+  min-height: 160px;
+  background: #eef3fb;
+  border-radius: 18px;
+  padding: 24px 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.aluno {
+  padding: 8px 0;
+  font-size: 15px;
+  color: #2b3350;
+  width: 100%;
+}
+
+.nome {
+  font-family: Georgia, serif;
+  font-weight: bold;
+}
+
+.aprovado {
+  color: #2e8b57;
+}
+.recuperacao {
+  color: #b8860b;
+}
+.reprovado {
+  color: #b3402a;
+}
+
+.vazio {
+  color: #8a93b3;
+  font-style: italic;
+}
+
+.campo {
+  width: 100%;
+  max-width: 300px;
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+.campo label {
+  display: block;
+  font-size: 13px;
+  color: #5c6789;
+  margin-bottom: 4px;
+}
+
+.campo input {
+  width: 100%;
+  padding: 8px;
+  border: none;
+  border-radius: 8px;
+  background: #ffffff;
+  font-family: "Trebuchet MS", sans-serif;
+  font-size: 14px;
+  text-align: center;
+}
+
+.notas {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+button.salvar {
+  font-family: "Trebuchet MS", sans-serif;
+  background: #3a3f6e;
+  color: #ffffff;
+  border: none;
+  border-radius: 30px;
+  padding: 10px 22px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.aviso {
+  color: #b3402a;
+  font-size: 13px;
+  margin-top: 8px;
 }
