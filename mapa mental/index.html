@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mapa mental sobre requisições HTTP.">
+  <title>Requisições HTTP</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="mapa" aria-labelledby="titulo">
+    <svg class="conexoes" viewBox="0 0 1200 576" preserveAspectRatio="none" aria-hidden="true">
+      <path class="linha-fluxo" d="M 600 288 C 490 288 530 90 420 90" />
+      <path class="linha-metodos" d="M 600 288 C 710 288 670 90 780 90" />
+      <path class="linha-url" d="M 600 288 H 420" />
+      <path class="linha-cabecalhos" d="M 600 288 H 780" />
+      <path class="linha-corpo" d="M 600 288 C 490 288 530 486 420 486" />
+      <path class="linha-resposta" d="M 600 288 C 710 288 670 486 780 486" />
+      <g class="pontos">
+        <circle class="linha-fluxo" cx="420" cy="90" r="5" />
+        <circle class="linha-metodos" cx="780" cy="90" r="5" />
+        <circle class="linha-url" cx="420" cy="288" r="5" />
+        <circle class="linha-cabecalhos" cx="780" cy="288" r="5" />
+        <circle class="linha-corpo" cx="420" cy="486" r="5" />
+        <circle class="linha-resposta" cx="780" cy="486" r="5" />
+      </g>
+    </svg>
+
+    <section class="centro">
+      <span class="troca" aria-hidden="true">⇄</span>
+      <h1 id="titulo"><span>Requisições</span>HTTP</h1>
+      <p>A comunicação entre<br>cliente e servidor</p>
+      <div class="ida-volta">pedido <span>→</span> resposta</div>
+    </section>
+
+    <section class="ramo fluxo" aria-labelledby="fluxo">
+      <h2 id="fluxo"><span class="numero">01</span> Como funciona</h2>
+      <ul>
+        <li><strong>Cliente</strong> faz uma requisição.</li>
+        <li><strong>Servidor</strong> processa o pedido.</li>
+        <li><strong>Resposta</strong> volta para o cliente.</li>
+      </ul>
+      <p class="lembrete">Cada pedido é independente. Cookies ajudam a manter uma sessão.</p>
+    </section>
+
+    <section class="ramo metodos" aria-labelledby="metodos">
+      <h2 id="metodos"><span class="numero">02</span> Métodos</h2>
+      <ul class="lista-codigos">
+        <li><code>GET</code><span>Buscar um recurso.</span></li>
+        <li><code>POST</code><span>Enviar dados para processamento.</span></li>
+        <li><code>PUT</code><span>Criar ou substituir um recurso.</span></li>
+        <li><code>PATCH</code><span>Alterar parte de um recurso.</span></li>
+        <li><code>DELETE</code><span>Solicitar a remoção.</span></li>
+      </ul>
+    </section>
+
+    <section class="ramo endereco" aria-labelledby="endereco">
+      <h2 id="endereco"><span class="numero">03</span> URL e destino</h2>
+      <div class="endereco-exemplo"><code>https://site.com/livros?pagina=2</code></div>
+      <ul>
+        <li><strong>https://</strong> transporte protegido com TLS.</li>
+        <li><strong>site.com</strong> é o domínio.</li>
+        <li><strong>/livros</strong> é o caminho do recurso.</li>
+        <li><strong>?pagina=2</strong> é um parâmetro de consulta.</li>
+      </ul>
+    </section>
+
+    <section class="ramo cabecalhos" aria-labelledby="cabecalhos">
+      <h2 id="cabecalhos"><span class="numero">04</span> Cabeçalhos</h2>
+      <p class="descricao">Informações que acompanham a mensagem.</p>
+      <ul class="lista-detalhada">
+        <li><strong>Content-Type</strong><span>Formato do corpo, como JSON.</span></li>
+        <li><strong>Accept</strong><span>Formatos aceitos pelo cliente.</span></li>
+        <li><strong>Authorization</strong><span>Credenciais de autenticação.</span></li>
+      </ul>
+    </section>
+
+    <section class="ramo corpo" aria-labelledby="corpo">
+      <h2 id="corpo"><span class="numero">05</span> Corpo do pedido</h2>
+      <p class="descricao">Dados enviados: JSON, formulário ou arquivo.</p>
+      <pre><code>{
+  "titulo": "Dom Casmurro",
+  "autor": "Machado de Assis"
+}</code></pre>
+      <p class="lembrete">GET normalmente não envia corpo.</p>
+    </section>
+
+    <section class="ramo resposta" aria-labelledby="resposta">
+      <h2 id="resposta"><span class="numero">06</span> Resposta e status</h2>
+      <ul class="lista-codigos">
+        <li><code>1xx</code><span>Informação <small>100 Continue</small></span></li>
+        <li><code>2xx</code><span>Sucesso <small>200 OK · 201 Created</small></span></li>
+        <li><code>3xx</code><span>Redirecionamento <small>301 Moved Permanently</small></span></li>
+        <li><code>4xx</code><span>Erro no pedido <small>404 Not Found</small></span></li>
+        <li><code>5xx</code><span>Erro no servidor <small>500 Internal Server Error</small></span></li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
